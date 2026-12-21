@@ -53,7 +53,3 @@ The project consists of two primary tables:
 To strengthen practical SQL skills and demonstrate how relational financial data can be queried and analyzed to identify loan portfolio trends, repayment patterns, and potential credit risk indicators.
 
 ---
-
-**Author:** Your Name  
-**Domain:** Data Analytics  
-**Database:** MySQL
