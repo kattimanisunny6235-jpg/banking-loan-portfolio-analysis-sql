@@ -39,14 +39,6 @@ The project consists of two primary tables:
 - MySQL Workbench
 - SQL
 
-## How to Run
-1. Install MySQL Server and MySQL Workbench.
-2. Clone or download this repository.
-3. Open the SQL scripts in MySQL Workbench.
-4. Execute the database schema script first.
-5. Import the sample data, if provided.
-6. Execute the analytical queries.
-
 **Note:** Review the setup script before executing it. It contains a database drop statement that may delete an existing database with the same name.
 
 ## Project Objective
